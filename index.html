@@ -201,6 +201,11 @@
   .crow{display:flex;gap:1.4vw}
   .note{text-align:center;padding:0 0 18px;margin-top:-6vh;position:relative;z-index:5;font-size:11px;letter-spacing:.08em;color:rgba(255,255,255,.45)}
   @media (max-width:900px){.row{grid-template-columns:repeat(3,1fr);gap:16px}nav{gap:1.2rem}}
+  @media (max-width:700px){
+    header{flex-direction:column;align-items:center;padding:7vw 5vw 0;gap:18px}
+    nav{flex-wrap:wrap;justify-content:center;gap:10px 20px;margin-top:0;max-width:360px}
+    nav label{font-size:13px;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
