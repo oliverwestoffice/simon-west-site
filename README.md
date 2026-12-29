@@ -1,5 +1,6 @@
 # Simon West Films website
 
-Static site. `index.html` is the page; photos live in `img/`.
+Live at https://simonwestfilms.com — hosted on GitHub Pages from the `main` branch (root folder).
+Static site: `index.html` is the whole page; photos live in `img/`. Pushing to `main` publishes.
 
-Hosted on Netlify: no build command, publish directory is the repo root.
+**Making changes? Read [HANDOVER.md](HANDOVER.md) first.**
